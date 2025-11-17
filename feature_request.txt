@@ -3,3 +3,8 @@
 3. Enable multi-user login
 4. Auto-backup feature
 5. Add email notification system
+
+Detailed Description:
+- UI dashboard speed can be optimized using caching.
+- Dark mode should include theme toggle.
+
