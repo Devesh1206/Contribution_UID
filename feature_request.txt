@@ -1,0 +1,5 @@
+1. Improve UI dashboard speed
+2. Add dark mode
+3. Enable multi-user login
+4. Auto-backup feature
+5. Add email notification system
